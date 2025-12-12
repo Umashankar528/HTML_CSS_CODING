@@ -1,0 +1,12 @@
+p{
+        background-color: blue;
+        font-size: 18px;
+    }
+    #p1{
+        background-color: red;
+        color: yellow;
+    }
+    .demo{
+        background-color: aqua;
+        color:pink;
+    }
